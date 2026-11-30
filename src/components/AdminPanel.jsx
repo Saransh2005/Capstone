@@ -213,7 +213,7 @@ export function AdminPanel({ schemes, setSchemes, partners, setPartners, onReset
               <p className="text-xs text-rose-600 font-semibold mt-1.5">{loginError}</p>
             )}
             <span className="text-[11px] text-slate-400 mt-1.5 block">
-              Demo passcode: <code className="bg-slate-100 px-1.5 py-0.5 text-[#EE3E23] font-mono font-semibold">sih2026</code>
+              Enter your configured <code className="bg-slate-100 px-1.5 py-0.5 text-[#EE3E23] font-mono font-semibold">ADMIN_PASSCODE</code> (local default: <code className="bg-slate-100 px-1 py-0.5 font-mono">sih2026</code>)
             </span>
           </div>
 

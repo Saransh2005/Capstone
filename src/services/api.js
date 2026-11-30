@@ -9,7 +9,8 @@ import { INITIAL_PARTNERS } from '../data/partners';
 import { evaluateAllSchemes } from './eligibilityEngine';
 import { generateAssistantResponse } from './ragAssistant';
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:5001/api';
+const RAW_API_URL = (import.meta.env.VITE_API_URL || 'http://localhost:5001/api').trim().replace(/\/+$/, '');
+const API_BASE_URL = RAW_API_URL.endsWith('/api') ? RAW_API_URL : `${RAW_API_URL}/api`;
 const ADMIN_TOKEN_KEY = 'udyamsathi_admin_token';
 
 export function getAdminToken() {
